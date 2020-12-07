@@ -10,7 +10,7 @@
 
 ### installation 
 
-Create a virtual environment via https://virtualenv.pypa.io/en/stable/ or conda. The analysis pipeline is based on kedro https://pypi.org/project/kedro/ version 0.16.6 ,whcih can be installed by
+Create a virtual environment via https://virtualenv.pypa.io/en/stable/ or conda. The analysis pipeline is based on kedro https://pypi.org/project/kedro/ version 0.16.6 , which can be installed by
 
 pip install kedro==0.16.6
 
