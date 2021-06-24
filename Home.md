@@ -18,8 +18,6 @@ The pipeline assumes tracking data that is formatted according to the Cell Migra
 
 The main pipeline "trajectory_analysis_pipeline" contains the code to quantify the movement of endothelial cells in the zebrafish vessel network. 
 
-![](https://github.com/wgiese/zebrafish_ec_migration/blob/master/docs/source/trajectory_alignment_fish_github.png)
-
 
 
 ### example pre-processing used in our paper (not covered in this pipeline)
