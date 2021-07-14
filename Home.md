@@ -1,4 +1,4 @@
-# Quantification of Endothelial Cell Migration
+# Quantification of endothelial cell migration
 
 ### Installation 
 
