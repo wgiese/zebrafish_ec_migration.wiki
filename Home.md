@@ -1,8 +1,8 @@
 # Quantification of Endothelial Cell Migration
 
-### installation 
+### Installation 
 
-We recommend to create a virtual environment via virtualenv (see https://virtualenv.pypa.io/) or conda. The analysis pipeline is based on kedro https://pypi.org/project/kedro/ version 0.16.6, which can be installed by
+We recommend to create a conda environment or virtual environment via virtualenv (see https://virtualenv.pypa.io/). The analysis pipeline is based on kedro https://pypi.org/project/kedro/ version 0.16.6, which can be installed by
 
 pip install kedro==0.16.6
 
@@ -27,4 +27,9 @@ The main pipeline "trajectory_analysis_pipeline" contains the code to quantify t
 * Step 3: segmentation of nuclei (here by IMARIS)
 * Step 4: tracking of nuclei (here by IMARIS)
 * Step 5: Conversion of tracking data ( from IMARIS) according to the CMSO standard (here exemplified for IMARIS) 
+
+### Data availability
+
+Selection of embryos was performed using the following criteria: normal morphology, beating heart, presence of circulating red blood cells (in the case of MO-Gata1 visualization of formed lumens and heart beat-related expanding aorta). Live imaging movies in which embryos moved from the field of view (translational movement) were excluded from the analysis as not all time points could be followed.
+
 
