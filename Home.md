@@ -26,7 +26,7 @@ The main pipeline "trajectory_analysis_pipeline" contains the code to quantify t
 * Step 2: motion correction (here by IMARIS)
 * Step 3: segmentation of nuclei (here by IMARIS)
 * Step 4: tracking of nuclei (here by IMARIS)
-* Step 5: Conversion of tracking data ( from IMARIS) according to the CMSO standard (here exemplified for IMARIS) 
+* Step 5: Conversion of tracking data (from IMARIS) according to the CMSO standard (here exemplified for IMARIS) 
 
 ### Data availability
 
