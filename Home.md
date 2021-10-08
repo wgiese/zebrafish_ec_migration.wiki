@@ -30,7 +30,7 @@ The main pipeline "trajectory_analysis_pipeline" contains the code to quantify t
 
 ### Data availability
 
-The tracking data will soon be available on Mendeley. 
+The tracking data will soon be available on Dryad. 
 
 Selection of embryos was performed using the following criteria: normal morphology, beating heart, presence of circulating red blood cells (in the case of MO-Gata1 visualization of formed lumens and heart beat-related expanding aorta). Live imaging movies in which embryos moved from the field of view (translational movement) were excluded from the analysis as not all time points could be followed.
 
